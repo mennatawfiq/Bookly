@@ -15,7 +15,9 @@
     "build": "tsc",
     "start": "node dist/src/server.js",
     "seed:admin": "node dist/src/scripts/run-seed-admin.js",
-    "test:db:migrate": "dotenv -e .env.test -- prisma migrate deploy"
+    "test:db:migrate": "dotenv -e .env.test -- prisma migrate deploy",
+    "seed:benchmark": "tsx src/scripts/run-seed-benchmark.ts",
+    "benchmark:events": "tsx src/scripts/benchmark-events.ts"
   },
   "repository": {
     "type": "git",

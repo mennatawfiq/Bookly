@@ -55,17 +55,17 @@ You need a `.env` file first (see below).
 
 ## Environment variables
 
-| Variable | Meaning |
-| --- | --- |
-| `NODE_ENV` | `development`, `test`, or `production` |
-| `PORT` | Port the API listens on |
-| `DATABASE_URL` | PostgreSQL connection string |
-| `JWT_SECRET` | Long random secret for signing tokens |
-| `JWT_EXPIRES_IN` | Token lifetime, for example `1h` |
-| `CLIENT_ORIGIN_DEV`, `CLIENT_ORIGIN_PROD` | The one frontend origin allowed by CORS |
+| Variable                                  | Meaning                                                              |
+| ----------------------------------------- | -------------------------------------------------------------------- |
+| `NODE_ENV`                                | `development`, `test`, or `production`                               |
+| `PORT`                                    | Port the API listens on                                              |
+| `DATABASE_URL`                            | PostgreSQL connection string                                         |
+| `JWT_SECRET`                              | Long random secret for signing tokens                                |
+| `JWT_EXPIRES_IN`                          | Token lifetime, for example `1h`                                     |
+| `CLIENT_ORIGIN_DEV`, `CLIENT_ORIGIN_PROD` | The one frontend origin allowed by CORS                              |
 | `LOGIN_RATE_LIMIT`, `REGISTER_RATE_LIMIT` | Max failed logins per 15 min, and max registrations per hour, per IP |
-| `SENTRY_DSN` | Where errors are sent |
-| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | The first admin (password must be strong) |
+| `SENTRY_DSN`                              | Where errors are sent                                                |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD`           | The first admin (password must be strong)                            |
 
 The app refuses to start if one of the required variables is missing.
 
@@ -82,14 +82,14 @@ The tests refuse to run on any database not named `event_booking_test`, because 
 
 ## Scripts
 
-| Script | What it does |
-| --- | --- |
-| `npm run dev` | Dev server with auto reload |
-| `npm run build` / `npm start` | Compile and run |
-| `npm run typecheck` | Type check |
-| `npm run lint` / `npm run format` | ESLint / Prettier |
-| `npm test` | Run all tests once |
-| `npm run seed:admin` | Create the first admin |
+| Script                            | What it does                |
+| --------------------------------- | --------------------------- |
+| `npm run dev`                     | Dev server with auto reload |
+| `npm run build` / `npm start`     | Compile and run             |
+| `npm run typecheck`               | Type check                  |
+| `npm run lint` / `npm run format` | ESLint / Prettier           |
+| `npm test`                        | Run all tests once          |
+| `npm run seed:admin`              | Create the first admin      |
 
 ## API documentation
 
