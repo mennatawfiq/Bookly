@@ -14,3 +14,5 @@ prisma/generated
 .agents
 .windsurf
 skills-lock.json
+
+coverage/
